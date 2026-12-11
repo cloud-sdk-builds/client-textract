@@ -1,12 +1,12 @@
 # 🟡 Community Browser CDN Build – JavaScript SDK Client Package
 
 This repository provides a **community-maintained, browser-ready distribution** of the npm module
-[`@aws-sdk/client-textract`](https://www.npmjs.com/package/@aws-sdk/client-textract/v/3.1188.0).
+[`@aws-sdk/client-textract`](https://www.npmjs.com/package/@aws-sdk/client-textract/v/3.1189.0).
 
 Refer to the links below for detailed documentation:
 - All Services - [https://cloud-sdk-builds.github.io](https://cloud-sdk-builds.github.io/)
 - @aws-sdk/client-textract - [https://cloud-sdk-builds.github.io/?sdk=client-textract](https://cloud-sdk-builds.github.io/?sdk=client-textract)
-- @aws-sdk/client-textract v3.1188.0 - [https://cloud-sdk-builds.github.io/?sdk=client-textract&version=3.1188.0](https://cloud-sdk-builds.github.io/?sdk=client-textract&version=3.1188.0)
+- @aws-sdk/client-textract v3.1189.0 - [https://cloud-sdk-builds.github.io/?sdk=client-textract&version=3.1189.0](https://cloud-sdk-builds.github.io/?sdk=client-textract&version=3.1189.0)
 
 Each package is **automatically built and published to a CDN**, allowing developers to use the SDK client **directly in browsers** with **zero bundling or build steps**.
 
@@ -33,13 +33,13 @@ You can use this package directly in the browser via **jsDelivr** using an **imp
 CDN URL
 
 ```text
-https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-textract@3.1188.0/index.min.mjs
+https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-textract@3.1189.0/index.min.mjs
 ```
 
 SRI SHA Hash
 
 ```text
-sha384-p2xu67eGKLUAK3FDaTyx/61/NT4dSprY5DUBIrqgrz544yf05xlYvFlWhTai+UH8
+sha384-4WrHQn9wMGTT1licqyyyNJaJVm38D5AljnJ23xXQiRCruEViIzXfc7YyeGc0B1/v
 ```
 
 ### 📌 Latest Version
@@ -66,10 +66,10 @@ ImportMap
 <script type="importmap">
       {
         "imports": {
-            "@aws-sdk/client-textract": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-textract@3.1188.0/index.min.mjs"
+            "@aws-sdk/client-textract": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-textract@3.1189.0/index.min.mjs"
         },
           "integrity": {
-            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-textract@3.1188.0/index.min.mjs": "sha384-p2xu67eGKLUAK3FDaTyx/61/NT4dSprY5DUBIrqgrz544yf05xlYvFlWhTai+UH8"
+            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-textract@3.1189.0/index.min.mjs": "sha384-4WrHQn9wMGTT1licqyyyNJaJVm38D5AljnJ23xXQiRCruEViIzXfc7YyeGc0B1/v"
         }
       }
 </script>
@@ -86,10 +86,10 @@ Full Importmap Example
             <script type="importmap">
                   {
                     "imports": {
-                        "@aws-sdk/client-textract": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-textract@3.1188.0/index.min.mjs"
+                        "@aws-sdk/client-textract": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-textract@3.1189.0/index.min.mjs"
                     },
                       "integrity": {
-                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-textract@3.1188.0/index.min.mjs": "sha384-p2xu67eGKLUAK3FDaTyx/61/NT4dSprY5DUBIrqgrz544yf05xlYvFlWhTai+UH8"
+                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-textract@3.1189.0/index.min.mjs": "sha384-4WrHQn9wMGTT1licqyyyNJaJVm38D5AljnJ23xXQiRCruEViIzXfc7YyeGc0B1/v"
                     }
                   }
             </script>
@@ -156,7 +156,7 @@ Replace
 
 When using CDN builds in production environments:
 
-* Always pin to a specific version (`@3.1188.0`)
+* Always pin to a specific version (`@3.1189.0`)
 * Avoid using `latest` in production to prevent unexpected breaking changes
 
 ---
@@ -176,7 +176,7 @@ https://github.com/cloud-sdk-builds/.github/issues
 This distribution follows the license terms included in the repository:
 
 ```
-https://github.com/cloud-sdk-builds/client-textract/blob/refs/tags/3.1188.0/LICENSE
+https://github.com/cloud-sdk-builds/client-textract/blob/refs/tags/3.1189.0/LICENSE
 ```
 
 ---
